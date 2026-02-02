@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Global Styles */
+body { margin:0; font-family:'Inter', sans-serif; background:#f0f4f8; color:#333; scroll-behavior:smooth; }
+a { text-decoration:none; color:#14B8A6; }
+a:hover { text-decoration:underline; }
+
+/* Hero Section */
+header {
+  background: linear-gradient(135deg, #7F56D9, #14B8A6);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+header h1 { font-family:'Poppins', sans-serif; font-size:3rem; margin-bottom:15px; }
+header p { font-size:1.3rem; margin-bottom:25px; }
+header a.button {
+  background:white; color:#14B8A6; padding:15px 30px; border-radius:50px; font-weight:bold;
+  transition:0.3s; display:inline-block;
+}
+header a.button:hover { background:#e0e0e0; }
+
+/* Sections */
+section { padding:60px 20px; max-width:1100px; margin:auto; }
+h2 { text-align:center; font-family:'Poppins', sans-serif; color:#7F56D9; font-size:2.2rem; margin-bottom:30px; }
+
+/* Services */
+.services { display:flex; flex-wrap:wrap; justify-content:center; gap:25px; }
+.service-card { background:white; padding:25px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.1); width:280px; text-align:center; transition:0.3s; }
+.service-card:hover { transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15); }
+.service-card h3 { color:#14B8A6; margin-bottom:15px; }
+.service-card p { font-size:16px; line-height:1.5; }
+
+/* Contact Section */
+.contact { text-align:center; }
+.contact a.button { background:#14B8A6; color:white; padding:15px 35px; border-radius:50px; font-weight:bold; margin-top:15px; display:inline-block; transition:0.3s; }
+.contact a.button:hover { background:#0f7467; }
+
+/* Footer */
+footer { text-align:center; padding:25px; background:#333; color:white; }
+
+/* Floating WhatsApp Button */
+#whatsapp-float {
+  position:fixed; bottom:20px; right:20px; background:#25D366; color:white; border-radius:50%; width:60px; height:60px; display:flex; align-items:center; justify-content:center; font-size:30px; box-shadow:0 5px 15px rgba(0,0,0,0.3); z-index:1000;
+  transition:0.3s;
+}
+#whatsapp-float:hover { transform:scale(1.1); }
+
+/* Responsive */
+@media(max-width:700px){ .services{flex-direction:column; align-items:center;} header h1{font-size:2.2rem;} }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header>
+  <h1>Grow Your Business With Professional Social Media Management</h1>
+  <p>We help brands grow online through creative design, engaging videos, and expert account management.</p>
+  <a class="button" href="https://wa.me/923327867593">Contact on WhatsApp</a>
+</header>
+
+<!-- About Section -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>We are a professional Social Media Management team helping businesses and influencers build a strong online presence. Our services include creative graphic design, professional video editing, complete account handling, content planning & scheduling, and audience growth strategies.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>Graphic Design</h3>
+      <p>Eye-catching posts, banners, and thumbnails for all platforms.</p>
+    </div>
+    <div class="service-card">
+      <h3>Video Editing</h3>
+      <p>Reels, shorts, promotional videos & ads professionally edited.</p>
+    </div>
+    <div class="service-card">
+      <h3>Social Media Management</h3>
+      <p>Complete account handling, content scheduling, and engagement.</p>
+    </div>
+    <div class="service-card">
+      <h3>Content Planning</h3>
+      <p>Strategic content calendar to ensure consistent posting.</p>
+    </div>
+    <div class="service-card">
+      <h3>Growth Strategy</h3>
+      <p>Data-driven approach to grow your audience and engagement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>WhatsApp: <a href="https://wa.me/923327867593">+92 332 7867593</a></p>
+  <p>Email: <a href="mailto:ziarajpoot558@gmail.com">ziarajpoot558@gmail.com</a></p>
+  <a class="button" href="https://wa.me/923327867593">Chat on WhatsApp</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Social Media Management. All rights reserved.</p>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/923327867593" id="whatsapp-float">&#x2709;</a>
+
+</body>
+</html>
